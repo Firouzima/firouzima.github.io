@@ -9,4 +9,4 @@ title: "CV"
 
 **[Download CV (PDF)](files/Firouzi_M_CV.pdf)**
 
-*Last updated: September 2026*
+*Last updated: December 2026*
