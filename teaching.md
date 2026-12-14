@@ -11,7 +11,7 @@ I have worked as a teaching assistant in various courses at the University of Te
 
 - **Advanced Econometrics I** (*Fall 2025*)
 
-  Course materials and R scripts accessible at: [github.com/Firouzima/EconometricsinR](https://github.com/Firouzima/EconometricsinR)
+  Course materials and R scripts available on [GitHub](https://github.com/Firouzima/EconometricsinR)
   
 - **Statistics and Econometrics** (*Fall 2025*)
 
