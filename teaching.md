@@ -9,6 +9,8 @@ title: "Teaching"
 
 I have worked as a teaching assistant in various courses at the University of Tehran.
 
+- **Econometric Theory II** (*Fall 2026*)
+
 - **Advanced Econometrics I** (*Fall 2025*)
 
   Course materials and R scripts available on [GitHub](https://github.com/Firouzima/EconometricsinR)
