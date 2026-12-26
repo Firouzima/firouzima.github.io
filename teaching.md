@@ -13,4 +13,4 @@ I have worked as a teaching assistant in various courses at the University of Te
 | Master's | Advanced Econometrics I | Fall 2025 | [materials](https://github.com/Firouzima/EconometricsinR) |
 | Master's | Advanced Microeconomics I | Fall 2025 |  |
 | Master's | Statistics and Econometrics | Fall 2025 |  |
-| Undergraduate | Public Economics II | Spring 2026 |  |
+| Undergrad. | Public Economics II | Spring 2026 |  |
