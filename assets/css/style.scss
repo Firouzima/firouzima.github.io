@@ -23,10 +23,10 @@ th {
   font-weight: 600;
 }
 
-th:nth-child(1), td:nth-child(1) { width: 16%; }
+th:nth-child(1), td:nth-child(1) { width: 18%; }
 th:nth-child(2), td:nth-child(2) { width: 46%; }
 th:nth-child(3), td:nth-child(3) { width: 20%; }
-th:nth-child(4), td:nth-child(4) { width: 18%; }
+th:nth-child(4), td:nth-child(4) { width: 16%; }
 
 /* Responsive horizontal scrolling on phones */
 @media (max-width: 600px) {
